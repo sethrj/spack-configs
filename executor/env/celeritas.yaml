@@ -1,13 +1,13 @@
 spack:
   include:
-    - reqs-celer.yaml
+    - include/reqs-celer.yaml
   view: true
   specs:
     - cli11
     - cmake
     - nlohmann-json
       # ... plus packages required for *basic* realistic development
-    - geant4
+    - geant4@11.3.2 # Regression
     - git
     - googletest
     ## NOTE: use local brew install

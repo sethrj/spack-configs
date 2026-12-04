@@ -1,8 +1,11 @@
 spack:
   include:
-    - reqs-celer.yaml
+    - include/reqs-celer.yaml
   view: true
   specs:
     - cli11
+    - cmake
     - nlohmann-json
+    - git
     - googletest
+    - python

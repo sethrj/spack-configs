@@ -2,7 +2,6 @@ spack:
   include:
     - reqs-celer.yaml
   view: true
-
   specs:
     - cli11
     - cmake
@@ -14,7 +13,5 @@ spack:
     - covfie
     - hepmc3
     - ninja
-    # VecGeom deps
-    - veccore
-    - xerces-c
-    - curl # transient for xerces-c
+    - veccore@0.8.2
+    - root

@@ -1,4 +1,6 @@
 tap "chamburr/tap"
+# Static checker for GitHub Actions workflow files
+brew "actionlint"
 # Tool for generating GNU Standards-compliant Makefiles
 brew "automake"
 # Official Amazon AWS command-line interface
@@ -27,10 +29,10 @@ brew "coreutils"
 brew "doxygen"
 # GNU compiler collection
 brew "gcc"
-# TIFF library and utilities
-brew "libtiff"
 # Library for encoding and decoding .avif files
 brew "libavif"
+# TIFF library and utilities
+brew "libtiff"
 # GitHub command-line tool
 brew "gh"
 # OpenType text shaping engine
@@ -41,6 +43,8 @@ brew "openjpeg"
 brew "pango"
 # Distributed revision control system
 brew "git"
+# Quickly rewrite git repository history
+brew "git-filter-repo"
 # Git extension for versioning large files
 brew "git-lfs"
 # Find where a commit was merged in git
@@ -101,6 +105,8 @@ cask "latexit"
 cask "localsend"
 # Full TeX Live distribution without GUI applications
 cask "mactex-no-gui"
+# System-wide performance analysis tool
+cask "nvidia-nsight-systems"
 # Multimedia player
 cask "vlc"
 npm "@mermaid-js/mermaid-cli"
