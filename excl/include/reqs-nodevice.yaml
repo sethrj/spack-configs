@@ -4,14 +4,13 @@ packages:
       - ~cuda ~rocm
   arborx:
     require:
-      - ~cuda ~rocm
+      - ~cuda ~rocm +openmp
   cabana:
     require:
-      - ~cuda ~rocm
+      - ~cuda ~rocm +openmp
   covfie:
     require:
       - ~cuda ~rocm
   vecgeom:
     require:
       - ~cuda
-

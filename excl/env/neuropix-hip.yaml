@@ -1,0 +1,15 @@
+spack:
+  include: # Earlier is higher precedence
+    - include/excl.yaml
+    - include/reqs-hip.yaml
+    - include/reqs-neuropix.yaml
+    - include/prefs-hep-nogui.yaml
+    - include/ext-ubunutu24.yaml
+
+  view:
+    default:
+      root: /auto/projects/celeritas/view/neuropix-hip
+
+  specs:
+    - $specs_allpix
+    - hip+rocm

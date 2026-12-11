@@ -1,0 +1,21 @@
+spack:
+  include:
+    - include/excl.yaml
+    - include/reqs-hip.yaml
+    - include/reqs-celer.yaml
+    - include/reqs-fnal-ci.yaml
+    - include/prefs-hep-nogui.yaml
+    - include/ext-ubunutu24.yaml
+
+  view:
+    default:
+      root: /auto/projects/celeritas/view/dunesw-hip
+
+  specs:
+    - $specs_celer_dev
+    - $specs_celer_lib
+    - $specs_art
+    #- $specs_nu
+    - $specs_lar
+    - $specs_dune_sim
+    - $specs_celer_hip

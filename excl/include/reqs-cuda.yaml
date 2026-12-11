@@ -2,16 +2,19 @@ packages:
   all:
     variants:
       - ~rocm
+  # NOTE: kokkos supports only one arch at a time :( for now use A100
   arborx:
     require:
-      - +cuda cuda_arch=80,90
+      - +cuda cuda_arch=80
   cabana:
     require:
-      - +cuda cuda_arch=80,90
+      - +cuda cuda_arch=80
+  kokkos:
+    require:
+      - +cuda cuda_arch=80
   covfie:
     require:
-      - +cuda cuda_arch=80,90
+      - +cuda cuda_arch=60,70,80,90
   vecgeom:
     require:
-      - +cuda cuda_arch=80,90
-
+      - +cuda cuda_arch=60,70,80,90

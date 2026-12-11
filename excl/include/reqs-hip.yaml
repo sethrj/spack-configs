@@ -1,0 +1,20 @@
+packages:
+  all:
+    variants:
+      - ~cuda
+  # NOTE: kokkos supports only one arch at a time :( for now use A100
+  arborx:
+    require:
+      - +rocm amdgpu_target=gfx942
+  cabana:
+    require:
+      - +rocm amdgpu_target=gfx942
+  kokkos:
+    require:
+      - +rocm amdgpu_target=gfx942
+  covfie:
+    require:
+      - +rocm amdgpu_target=gfx90a,gfx942
+  vecgeom:
+    require:
+      - ~cuda

@@ -1,0 +1,537 @@
+/auto/projects/celeritas/environments/celer-cuda/spack.yaml:1                     spack:
+/auto/projects/celeritas/environments/celer-cuda/spack.yaml:2                       include: -
+/auto/projects/celeritas/environments/celer-cuda/spack.yaml:3                         include/excl.yaml
+/auto/projects/celeritas/environments/celer-cuda/spack.yaml:4                       - include/reqs-cuda.yaml
+/auto/projects/celeritas/environments/celer-cuda/spack.yaml:5                       - include/reqs-celer.yaml
+/auto/projects/celeritas/environments/celer-cuda/spack.yaml:6                       - include/prefs-hep-nogui.yaml
+/auto/projects/celeritas/environments/celer-cuda/spack.yaml:7                       - include/ext-ubunutu24.yaml
+/auto/projects/celeritas/spack/etc/spack/include.yaml:3                             - name: user
+/auto/projects/celeritas/spack/etc/spack/include.yaml:4                               path_override_env_var: SPACK_USER_CONFIG_PATH
+/auto/projects/celeritas/spack/etc/spack/include.yaml:5                               path: ~/.spack
+/auto/projects/celeritas/spack/etc/spack/include.yaml:6                               optional: True
+/auto/projects/celeritas/spack/etc/spack/include.yaml:7                               prefer_modify: True
+/auto/projects/celeritas/spack/etc/spack/include.yaml:8                               when: '"SPACK_DISABLE_LOCAL_CONFIG" not in env'
+/auto/projects/celeritas/spack/etc/spack/include.yaml:11                            - name: site
+/auto/projects/celeritas/spack/etc/spack/include.yaml:12                              path: $spack/etc/spack/site
+/auto/projects/celeritas/spack/etc/spack/include.yaml:13                              optional: True
+/auto/projects/celeritas/spack/etc/spack/include.yaml:16                            - name: system
+/auto/projects/celeritas/spack/etc/spack/include.yaml:17                              path_override_env_var: SPACK_SYSTEM_CONFIG_PATH
+/auto/projects/celeritas/spack/etc/spack/include.yaml:18                              path: /etc/spack
+/auto/projects/celeritas/spack/etc/spack/include.yaml:19                              optional: True
+/auto/projects/celeritas/spack/etc/spack/include.yaml:20                              when: '"SPACK_DISABLE_LOCAL_CONFIG" not in env'
+/auto/projects/celeritas/spack/etc/spack/defaults/include.yaml:3                    - path: ${platform}
+/auto/projects/celeritas/spack/etc/spack/defaults/include.yaml:4                      optional: True
+/auto/projects/celeritas/spack/etc/spack/defaults/include.yaml:7                    - path: base
+/auto/projects/celeritas/environments/celer-cuda/spack.yaml:9                       view:
+/auto/projects/celeritas/environments/celer-cuda/spack.yaml:10                        default:
+/auto/projects/celeritas/environments/celer-cuda/spack.yaml:11                          root: /auto/projects/celeritas/view/cuda
+/auto/projects/celeritas/environments/celer-cuda/spack.yaml:13                      specs:
+/auto/projects/celeritas/environments/celer-cuda/spack.yaml:14                      - $specs_celer_dev
+/auto/projects/celeritas/environments/celer-cuda/spack.yaml:15                      - $specs_celer_lib
+/auto/projects/celeritas/environments/celer-cuda/spack.yaml:16                      - $specs_excl_util
+/auto/projects/celeritas/environments/celer-cuda/spack.yaml:17                      - cuda
+/auto/projects/celeritas/environments/celer-cuda/spack.yaml:17                      compilers: []
+/auto/projects/celeritas/environments/celer-cuda/spack.yaml:17                      concretizer:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:24                 unify: True
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:25                 targets:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:26                   granularity: generic
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:27                   host_compatible: True
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:28                 duplicates:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:29                   max_dupes:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:30                     default: 1
+/auto/projects/celeritas/spack/etc/spack/defaults/base/concretizer.yaml:45              strategy: minimal
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:31                 compiler_mixing: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/concretizer.yaml:18            reuse: True
+/auto/projects/celeritas/spack/etc/spack/defaults/base/concretizer.yaml:76            os_compatible: {}
+/auto/projects/celeritas/spack/etc/spack/defaults/base/concretizer.yaml:84            splice:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/concretizer.yaml:85              explicit: []
+/auto/projects/celeritas/spack/etc/spack/defaults/base/concretizer.yaml:86              automatic: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/concretizer.yaml:88            timeout: 0
+/auto/projects/celeritas/spack/etc/spack/defaults/base/concretizer.yaml:94            error_on_timeout: True
+/auto/projects/celeritas/spack/etc/spack/defaults/base/concretizer.yaml:98            static_analysis: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/concretizer.yaml:104           concretization_cache:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/concretizer.yaml:105             enable: True
+/auto/projects/celeritas/spack/etc/spack/defaults/base/concretizer.yaml:108           externals:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/concretizer.yaml:112             completion: default_variants
+/auto/projects/celeritas/spack/etc/spack/defaults/base/concretizer.yaml:112         definitions:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:34               - specs_excl_util:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:35                 - git-lfs
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:36                 - gh
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:37                 - libtree
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:38                 - jq
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:40               - specs_excl_ana:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:41                 - py-uproot
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:42                 - py-numpy
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:43                 - py-pandas +performance
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:44                 - py-matplotlib
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:45                 - py-ipykernel
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:42         - specs_celer_dev:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:43           - ccache
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:44           - py-pre-commit
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:45           - cmake
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:46           - ninja
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:47           - git
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:48           - python
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:49         - specs_celer_lib:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:50           - cli11
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:51           - nlohmann-json
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:52           - geant4
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:53           - googletest
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:54           - covfie
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:55           - g4vg
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:56           - hepmc3
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:57           - vecgeom
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:58           - root
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:59         - specs_celer_hip:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:60           - hip+rocm
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:61           - hiprand+rocm
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:62           - hipcub+rocm
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:63           - rocthrust
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:63         env_vars: {}
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:63         develop: {}
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:63         mirrors:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:17                 projects:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:18                   url: /auto/projects/celeritas/cache/spack-binary
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:19                   binary: True
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:20                   signed: False
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:21                   autopush: False
+/auto/projects/celeritas/spack/etc/spack/site/mirrors.yaml:8                          celeritas:
+/auto/projects/celeritas/spack/etc/spack/site/mirrors.yaml:9                            url: oci://ghcr.io/celeritas-project/spack-buildcache
+/auto/projects/celeritas/spack/etc/spack/site/mirrors.yaml:10                           binary: True
+/auto/projects/celeritas/spack/etc/spack/site/mirrors.yaml:11                           signed: False
+/auto/projects/celeritas/spack/etc/spack/site/mirrors.yaml:12                           autopush: False
+/auto/projects/celeritas/spack/etc/spack/site/mirrors.yaml:13                           access_pair:
+/auto/projects/celeritas/spack/etc/spack/site/mirrors.yaml:14                             id_variable: GITHUB_USER
+/auto/projects/celeritas/spack/etc/spack/site/mirrors.yaml:15                             secret_variable: GITHUB_TOKEN
+/auto/projects/celeritas/spack/etc/spack/site/mirrors.yaml:17                         sethrj:
+/auto/projects/celeritas/spack/etc/spack/site/mirrors.yaml:18                           url: oci://ghcr.io/sethrj/spack-buildcache
+/auto/projects/celeritas/spack/etc/spack/site/mirrors.yaml:19                           binary: True
+/auto/projects/celeritas/spack/etc/spack/site/mirrors.yaml:20                           signed: False
+/auto/projects/celeritas/spack/etc/spack/site/mirrors.yaml:21                           autopush: False
+/auto/projects/celeritas/spack/etc/spack/site/mirrors.yaml:22                           access_pair:
+/auto/projects/celeritas/spack/etc/spack/site/mirrors.yaml:23                             id_variable: GITHUB_USER
+/auto/projects/celeritas/spack/etc/spack/site/mirrors.yaml:24                             secret_variable: GITHUB_TOKEN
+/auto/projects/celeritas/spack/etc/spack/defaults/base/mirrors.yaml:2                 spack-public:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/mirrors.yaml:3                   binary: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/mirrors.yaml:4                   url: https://mirror.spack.io
+/auto/projects/celeritas/spack/etc/spack/defaults/base/mirrors.yaml:4               repos:
+/auto/projects/celeritas/spack/etc/spack/site/repos.yaml:2                            builtin:
+/auto/projects/celeritas/spack/etc/spack/site/repos.yaml:3                              destination: /auto/projects/celeritas/repos/builtin
+/auto/projects/celeritas/spack/etc/spack/defaults/base/repos.yaml:15                    git: https://github.com/spack/spack-packages.git
+/auto/projects/celeritas/spack/etc/spack/defaults/base/repos.yaml:15                packages:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:48                 all:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:51                   target: [x86_64_v3]
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:52                   require:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:53                   - cxxstd=20
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:54                   - target=x86_64_v3
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:55                   prefer:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:56                   - cxxstd=20
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:57                   - target=x86_64_v3
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:58                   variants:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:60                   - generator=ninja
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:61                   - cxxstd=20
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-cuda.yaml:4               - ~rocm
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:62                   providers:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:52                   mpi: [openmpi, mpich]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:72                   zlib-api: [zlib-ng+compat, zlib]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:19                   awk: [gawk]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:20                   armci: [armcimpi]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:21                   blas: [openblas]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:22                   c: [gcc, llvm, intel-oneapi-compilers]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:23                   cuda-lang: [cuda]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:24                   cxx: [gcc, llvm, intel-oneapi-compilers]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:25                   daal: [intel-oneapi-daal]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:26                   elf: [elfutils]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:27                   fftw-api: [fftw, amdfftw]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:28                   flame: [libflame, amdlibflame]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:29                   fortran: [gcc, llvm, intel-oneapi-compilers]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:30                   fortran-rt: [gcc-runtime, intel-oneapi-runtime]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:31                   fuse: [libfuse]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:32                   gl: [glx, osmesa]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:33                   glu: [mesa-glu, openglu]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:34                   golang: [go, gcc]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:35                   go-or-gccgo-bootstrap: [go-bootstrap, gcc]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:36                   hip-lang: [llvm-amdgpu]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:37                   iconv: [libiconv]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:38                   ipp: [intel-oneapi-ipp]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:39                   java: [openjdk, jdk]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:40                   jpeg: [libjpeg-turbo, libjpeg]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:41                   lapack: [openblas]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:42                   libc: [glibc, musl]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:43                   libgfortran: [gcc-runtime]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:44                   libglx: [mesa+glx]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:45                   libifcore: [intel-oneapi-runtime]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:46                   libllvm: [llvm]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:47                   lua-lang: [lua, lua-luajit-openresty, lua-luajit]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:48                   luajit: [lua-luajit-openresty, lua-luajit]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:49                   mariadb-client: [mariadb-c-client, mariadb]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:50                   mkl: [intel-oneapi-mkl]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:51                   mpe: [mpe2]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:53                   mysql-client: [mysql, mariadb-c-client]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:54                   opencl: [pocl]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:55                   onedal: [intel-oneapi-dal]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:56                   pbs: [openpbs, torque]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:57                   pil: [py-pillow]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:58                   pkgconfig: [pkgconf, pkg-config]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:59                   qmake: [qt-base, qt]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:60                   rpc: [libtirpc]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:61                   scalapack: [netlib-scalapack, amdscalapack]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:62                   sycl: [hipsycl]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:63                   szip: [libaec, libszip]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:64                   tbb: [intel-tbb]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:65                   unwind: [libunwind]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:66                   uuid: [util-linux-uuid, libuuid]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:67                   wasi-sdk: [wasi-sdk-prebuilt]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:68                   xkbdata-api: [xkeyboard-config, xkbdata]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:69                   xxd: [xxd-standalone, vim]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:70                   yacc: [bison, byacc]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:71                   ziglang: [zig]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:73                 permissions:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:74                   read: world
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:75                   write: user
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:67                 c:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:68                   require:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:69                   - gcc@13.3.0
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:70                 cxx:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:71                   require:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:72                   - gcc@13.3.0
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:73                 fortran:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:74                   require:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:75                   - gcc@13.3.0
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:78                 openmpi:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:79                   variants:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:80                   - ~fortran
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:83                 cuda:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:84                   require:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:85                   - '@12.9'
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:88                 hip:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:89                   require:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:90                   - '@7.2'
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:91                 llvm-amdgpu:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:92                   require:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:93                   - '@7.2'
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:94                 hsa-rocr-dev:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:95                   require:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:96                   - '@7.2'
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:97                 comgr:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:98                   require:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:99                   - '@7.2'
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:100                rocm-device-libs:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:101                  require:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:102                  - '@7.2'
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:103                rocm-core:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:104                  require:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:105                  - '@7.2'
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:107                hdf5:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:108                  prefer:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:109                  - ~cxx
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:111                python:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:112                  version:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:113                  - '3.14'
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:29             require:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:30             - '@3.9:'
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:115                py-torch:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:116                  buildable: False
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:118                doxygen:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:119                  require:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:120                  - generator=make
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:121                xrootd:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:122                  require:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:123                  - generator=make
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-cuda.yaml:6             arborx:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-cuda.yaml:7               require:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-cuda.yaml:8               - +cuda cuda_arch=80
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-cuda.yaml:9             cabana:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-cuda.yaml:10              require:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-cuda.yaml:11              - +cuda cuda_arch=80
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-cuda.yaml:12            kokkos:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-cuda.yaml:13              require:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-cuda.yaml:14              - +cuda cuda_arch=80
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-cuda.yaml:15            covfie:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-cuda.yaml:16              require:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-cuda.yaml:17              - +cuda cuda_arch=60,70,80,90
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:10             - '@0.13:'
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-cuda.yaml:18            vecgeom:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-cuda.yaml:19              require:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-cuda.yaml:20              - +cuda cuda_arch=60,70,80,90
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:36             - '@1.2.10:1,2.2:'
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:37             - +gdml
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:38             version:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:39             - '2'
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:2            cli11:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:3              require:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:4              - '@2.4:'
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:5            cmake:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:6              require:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:7              - '@3.21:'
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:11           dd4hep:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:12             require:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:13             - '@1.33:'
+/auto/projects/celeritas/environments/celer-cuda/include/prefs-hep-nogui.yaml:12        prefer:
+/auto/projects/celeritas/environments/celer-cuda/include/prefs-hep-nogui.yaml:14        - ~utilityapps ~ddeve
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:14           g4vg:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:15             require:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:16             - '@1.0.3:'
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:17           geant4:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:18             require:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:19             - '@10.5:'
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:20             version:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:21             - '11.3'
+/auto/projects/celeritas/environments/celer-cuda/include/prefs-hep-nogui.yaml:16        prefer:
+/auto/projects/celeritas/environments/celer-cuda/include/prefs-hep-nogui.yaml:17        - ~opengl ~qt ~x11
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:22           googletest:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:23             require:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:24             - '@1.10:'
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:25           nlohmann-json:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:26             require:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:27             - '@3.7.0:'
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:31           root:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:32             require:
+/auto/projects/celeritas/environments/celer-cuda/include/reqs-celer.yaml:33             - '@6.28:'
+/auto/projects/celeritas/environments/celer-cuda/include/prefs-hep-nogui.yaml:19        prefer:
+/auto/projects/celeritas/environments/celer-cuda/include/prefs-hep-nogui.yaml:21        - ~aqua ~opengl ~x ~webgui
+/auto/projects/celeritas/environments/celer-cuda/include/prefs-hep-nogui.yaml:26        - ~davix ~examples ~tbb +root7 +geom +math
+/auto/projects/celeritas/environments/celer-cuda/include/prefs-hep-nogui.yaml:31      larsoft:
+/auto/projects/celeritas/environments/celer-cuda/include/prefs-hep-nogui.yaml:32        prefer:
+/auto/projects/celeritas/environments/celer-cuda/include/prefs-hep-nogui.yaml:33        - ~eventdisplay ~tensorflow
+/auto/projects/celeritas/environments/celer-cuda/include/prefs-hep-nogui.yaml:34      larpandoracontent:
+/auto/projects/celeritas/environments/celer-cuda/include/prefs-hep-nogui.yaml:35        prefer:
+/auto/projects/celeritas/environments/celer-cuda/include/prefs-hep-nogui.yaml:36        - ~monitoring
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:2         bash:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:3           buildable: False
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:4           externals:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:5           - spec: bash@5.2.21
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:6             prefix: /usr
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:7         gcc:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:8           buildable: False
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:9           externals:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:10          - spec: gcc@13.3.0 languages:='c,c++,fortran'
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:11            prefix: /usr
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:12            extra_attributes:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:13              compilers:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:14                c: /usr/bin/gcc-13
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:15                cxx: /usr/bin/g++-13
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:16                fortran: /usr/bin/gfortran-13
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:4                           - spec: gcc@9.5.0 languages:=c
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:5                             prefix: /usr
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:6                             extra_attributes:
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:7                               compilers:
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:8                                 c: /usr/bin/gcc-9
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:9                           - spec: gcc@11.5.0 languages:=c
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:10                            prefix: /usr
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:11                            extra_attributes:
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:12                              compilers:
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:13                                c: /usr/bin/gcc-11
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:14                          - spec: gcc@12.4.0 languages:='c,c++'
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:15                            prefix: /usr
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:16                            extra_attributes:
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:17                              compilers:
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:18                                c: /usr/bin/gcc-12
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:19                                cxx: /usr/bin/g++-12
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:20                          - spec: gcc@13.3.0 languages:='c,c++,fortran'
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:21                            prefix: /usr
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:22                            extra_attributes:
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:23                              compilers:
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:24                                c: /usr/bin/gcc
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:25                                cxx: /usr/bin/g++
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:26                                fortran: /usr/bin/gfortran
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:17        llvm:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:18          externals:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:19          - spec: llvm@18.1.3+clang~flang~lld~lldb
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:20            prefix: /usr
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:21            extra_attributes:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:22              compilers:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:23                c: /usr/bin/clang-18
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:24                cxx: /usr/bin/clang++-18
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:29                          - spec: llvm@14.0.6+clang~flang~lld~lldb
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:30                            prefix: /usr
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:31                            extra_attributes:
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:32                              compilers:
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:33                                c: /usr/bin/clang-14
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:34                                cxx: /usr/bin/clang++-14
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:35                          - spec: llvm@17.0.6+clang~flang~lld~lldb
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:36                            prefix: /usr
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:37                            extra_attributes:
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:38                              compilers:
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:39                                c: /usr/bin/clang-17
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:40                                cxx: /usr/bin/clang++-17
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:41                          - spec: llvm@18.1.3+clang~flang~lld~lldb
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:42                            prefix: /usr
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:43                            extra_attributes:
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:44                              compilers:
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:45                                c: /usr/bin/clang
+/auto/projects/celeritas/spack/etc/spack/site/packages.yaml:46                                cxx: /usr/bin/clang++
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:25          buildable: False
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:26        m4:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:27          externals:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:28          - spec: m4@1.4.19
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:29            prefix: /usr
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:30          buildable: False
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:31        perl:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:32          externals:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:33          - spec: perl@5.38.2~cpanm+opcode+open+shared+threads
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:34            prefix: /usr
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:35          buildable: False
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:36        autoconf:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:37          externals:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:38          - spec: autoconf@2.71
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:39            prefix: /usr
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:40          buildable: False
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:41        git:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:42          externals:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:43          - spec: git@2.43.0~tcltk
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:44            prefix: /usr
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:45          buildable: False
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:46        gmake:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:47          externals:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:48          - spec: gmake@4.3
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:49            prefix: /usr
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:50          buildable: False
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:51        libx11:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:52          buildable: False
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:53          externals:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:54          - spec: libx11@1.8.7
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:55            prefix: /usr
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:56        libglx:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:57          require: [opengl]
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:58        opengl:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:59          buildable: False
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:60          externals:
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:61          - prefix: /usr/
+/auto/projects/celeritas/environments/celer-cuda/include/ext-ubunutu24.yaml:62            spec: opengl@4.5
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:76               cce:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:77                 buildable: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:78               cray-fftw:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:79                 buildable: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:80               cray-libsci:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:81                 buildable: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:82               cray-mpich:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:83                 buildable: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:84               cray-mvapich2:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:85                 buildable: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:86               cray-pmi:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:87                 buildable: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:88               egl:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:89                 buildable: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:90               essl:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:91                 buildable: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:92               fj:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:93                 buildable: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:94               fujitsu-mpi:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:95                 buildable: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:96               fujitsu-ssl2:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:97                 buildable: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:98               glibc:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:99                 buildable: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:100              hpcx-mpi:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:101                buildable: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:102              iconv:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:103                prefer: [libiconv]
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:104              mpt:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:105                buildable: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:106              musl:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:107                buildable: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:110              spectrum-mpi:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:111                buildable: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:112              xl:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:113                buildable: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/packages.yaml:113            modules:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:19                prefix_inspections:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:20                  ./bin:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:21                  - PATH
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:22                  ./man:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:23                  - MANPATH
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:24                  ./share/man:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:25                  - MANPATH
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:26                  ./share/aclocal:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:27                  - ACLOCAL_PATH
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:28                  ./lib/pkgconfig:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:29                  - PKG_CONFIG_PATH
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:30                  ./lib64/pkgconfig:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:31                  - PKG_CONFIG_PATH
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:32                  ./share/pkgconfig:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:33                  - PKG_CONFIG_PATH
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:34                  ./:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:35                  - CMAKE_PREFIX_PATH
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:38                default:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:40                  roots:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:41                    tcl: $spack/share/spack/modules
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:42                    lmod: $spack/share/spack/lmod
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:44                  enable: []
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:46                  tcl:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:47                    all:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:48                      autoload: direct
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:51                  lmod:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:52                    all:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:53                      autoload: direct
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:54                    hierarchy:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:55                    - mpi
+/auto/projects/celeritas/spack/etc/spack/defaults/base/modules.yaml:55              config:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:2                  locks: False
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:3                  concurrent_packages: 16
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:4                  build_jobs: 64
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:5                  source_cache: /auto/projects/celeritas/cache/spack-source
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:6                  install_tree:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:7                    padded_length: 128
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:8                    projections:
+/auto/projects/celeritas/environments/celer-cuda/include/excl.yaml:9                      all: '{name}/{version}/{hash:7}'
+/auto/projects/celeritas/spack/etc/spack/site/config.yaml:8                             root: /auto/projects/celeritas/opt
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:33                 template_dirs:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:34                 - $spack/share/spack/templates
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:37                 license_dir: $spack/etc/spack/licenses
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:69                 build_stage:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:70                 - $tempdir/$user/spack-stage
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:71                 - $user_cache_path/stage
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:75                 stage_name: spack-stage-{name}-{version}-{hash}
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:80                 test_stage: $user_cache_path/test
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:93                 misc_cache: $user_cache_path/cache
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:97                 connect_timeout: 30
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:102                verify_ssl: True
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:108                ssl_certs: $SSL_CERT_FILE
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:116                suppress_gpg_warnings: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:121                checksum: True
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:126                deprecated: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:131                dirty: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:139                build_language: C
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:153                url_fetch_method: urllib
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:171                installer: new
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:179                sandbox:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:180                  enable: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:182                  allow_network: True
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:184                  allow_read: []
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:186                  allow_write: []
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:189                ccache: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:195                db_lock_timeout: 60
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:203                package_lock_timeout: null
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:208                shared_linking:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:213                  type: rpath
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:219                  bind: False
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:225                  missing_library_policy: ignore
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:230                allow_sgid: True
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:236                install_status: True
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:240                binary_index_ttl: 600
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:242                flags:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:244                  keep_werror: none
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:249                aliases:
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:250                  concretise: concretize
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:251                  containerise: containerize
+/auto/projects/celeritas/spack/etc/spack/defaults/base/config.yaml:252                  rm: remove
+_builtin                                                                              debug: False
+_builtin                                                                            upstreams: {}
+_builtin                                                                            bootstrap:
+/auto/projects/celeritas/spack/etc/spack/defaults/bootstrap.yaml:4                    enable: True
+/auto/projects/celeritas/spack/etc/spack/defaults/bootstrap.yaml:7                    root: $user_cache_path/bootstrap
+/auto/projects/celeritas/spack/etc/spack/defaults/bootstrap.yaml:11                   sources:
+/auto/projects/celeritas/spack/etc/spack/defaults/bootstrap.yaml:12                   - name: github-actions-v2
+/auto/projects/celeritas/spack/etc/spack/defaults/bootstrap.yaml:13                     metadata: $spack/share/spack/bootstrap/github-actions-v2
+/auto/projects/celeritas/spack/etc/spack/defaults/bootstrap.yaml:14                   - name: github-actions-v0.6
+/auto/projects/celeritas/spack/etc/spack/defaults/bootstrap.yaml:15                     metadata: $spack/share/spack/bootstrap/github-actions-v0.6
+/auto/projects/celeritas/spack/etc/spack/defaults/bootstrap.yaml:16                   - name: spack-install
+/auto/projects/celeritas/spack/etc/spack/defaults/bootstrap.yaml:17                     metadata: $spack/share/spack/bootstrap/spack-install
+/auto/projects/celeritas/spack/etc/spack/defaults/bootstrap.yaml:18                   trusted:
+/auto/projects/celeritas/spack/etc/spack/defaults/bootstrap.yaml:21                     github-actions-v2: True
+/auto/projects/celeritas/spack/etc/spack/defaults/bootstrap.yaml:22                     github-actions-v0.6: True
+/auto/projects/celeritas/spack/etc/spack/defaults/bootstrap.yaml:23                     spack-install: True
+/auto/projects/celeritas/spack/etc/spack/defaults/bootstrap.yaml:23                 ci: {}
+/auto/projects/celeritas/spack/etc/spack/defaults/bootstrap.yaml:23                 cdash: {}
+/auto/projects/celeritas/spack/etc/spack/defaults/bootstrap.yaml:23                 toolchains: {}
